@@ -1,0 +1,13 @@
+// იმპორტის დროს ქვედა ტირეს და გაფართოებას არ ვწერთ
+@import 'variables';
+@import 'header';
+@import 'sections';
+@import 'cards';
+
+
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}

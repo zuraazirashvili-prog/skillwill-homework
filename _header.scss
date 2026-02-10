@@ -1,0 +1,21 @@
+header {
+    background-color: $primary-color;
+    padding: $padding-standart;
+}
+nav{
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    ul{
+        list-style: none;
+        display: flex;
+        gap: 15px;
+        li a{
+            color:$text-light;
+            text-decoration: none;
+            &:hover{
+                color: $accent-color;
+            }
+        }
+    }
+}
